@@ -54,4 +54,6 @@ app.post('/api/chat', async (req, res) => {
     }
 });
 
-app.listen(5000, () => console.log('🚀 Gemini 3.1 Live at http://localhost:5000'));
+module.exports = app;
+
+
